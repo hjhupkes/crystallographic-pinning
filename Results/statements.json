@@ -1,0 +1,839 @@
+[
+  {
+    "label": "prop:interval",
+    "number": "1.2",
+    "title": "Interval structure",
+    "statement_sha256": "92c5bc64ccdc8396b6119d6c344254c8c9ed200dca58bf328cc4916cc685b24e",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.interval_structure"
+    ],
+    "file": "Results/Proposition_1_2_IntervalStructure.lean"
+  },
+  {
+    "label": "th:jump",
+    "number": "1.3",
+    "title": "Crystallographic pinning",
+    "statement_sha256": "539a45474030ecddd37409c576914a97b8649be17a55304ced596bb0752562f5",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.crystallographic_jump",
+      "Crystal.square_grid_nagumo",
+      "Crystal.approaches_neBot",
+      "Crystal.crystallographic_limits",
+      "Crystal.main_theorem",
+      "Crystal.endpoint_gap",
+      "Crystal.crystallographic_pinning",
+      "Crystal.combine_sides",
+      "Crystal.OneSidedJump.positive"
+    ],
+    "file": "Results/Theorem_1_3_CrystallographicPinning.lean"
+  },
+  {
+    "label": "prop:order",
+    "number": "2.3",
+    "title": "Endpoint isolation",
+    "statement_sha256": "2c73c23d6cf438b36234126e827eb4205fcd0b1df3230469e0b4655b4989d421",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.isolated",
+      "Crystal.endpoint_isolation",
+      "Crystal.ordered_of_alone"
+    ],
+    "file": "Results/Proposition_2_3_EndpointIsolation.lean"
+  },
+  {
+    "label": "prop:extract",
+    "number": "2.5",
+    "title": "Extraction",
+    "statement_sha256": "19b37c780bd93e6a5df89fcce33b82db918a2dc8c2475735126b20624542db39",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.extract_transition"
+    ],
+    "file": "Results/Proposition_2_5_Extraction.lean"
+  },
+  {
+    "label": "prop:exclude",
+    "number": "2.6",
+    "title": "Exclusion",
+    "statement_sha256": "2af7a16427b4c6d02b7dc3b2bf713f2888ec8ae1e7ed8b3b6f87c4ef4eee0555",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.exclude_transition",
+      "Crystal.exclude_layer"
+    ],
+    "file": "Results/Proposition_2_6_Exclusion.lean"
+  },
+  {
+    "label": "lem:comparison",
+    "number": "3.1",
+    "title": "Strong comparison",
+    "statement_sha256": "1bd8542af21685382731ac965da76be11db599d0439de0cbb20c41a485bd98cb",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.ordered_touch",
+      "Crystal.propagate"
+    ],
+    "file": "Results/Lemma_3_1_StrongComparison.lean"
+  },
+  {
+    "label": "lem:ends",
+    "number": "3.2",
+    "title": "End states",
+    "statement_sha256": "848aa2231c75a61a97551373740dc9adf937c577234060c3326e336eb1eea52a",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Profile.end_states",
+      "Crystal.Profile.both_signs",
+      "Crystal.flux_exists"
+    ],
+    "file": "Results/Lemma_3_2_EndStates.lean"
+  },
+  {
+    "label": "lem:sec",
+    "number": "3.3",
+    "title": "Divided differences on the tails",
+    "statement_sha256": "b88c5bd04b626eba9a98af62ad7895050f4604cbefaebef7788c2925f3ee07c8",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.tail_secants"
+    ],
+    "file": "Results/Lemma_3_3_DividedDifferencesOnTheTails.lean"
+  },
+  {
+    "label": "lem:extrema",
+    "number": "3.4",
+    "title": "Bounds for the discrete diffusion operator",
+    "statement_sha256": "dff932028e342dc482b6d56000eea17a358e01c6a4ff08115da91ce2e6d8e3e1",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.diffusion_bounds",
+      "Crystal.diffusion_limits"
+    ],
+    "file": "Results/Lemma_3_4_BoundsForTheDiscreteDiffusionOperator.lean"
+  },
+  {
+    "label": "lem:split",
+    "number": "3.5",
+    "title": "Comparison and linear estimates",
+    "statement_sha256": "704c1be4271d5a0b097df6f779481c2356c2c0b9293af37d6b320d1d59bb0cb6",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.finiteDiag_rank",
+      "Crystal.complex_summable",
+      "Crystal.comparison",
+      "Crystal.lin_split",
+      "Crystal.finiteDiag_apply",
+      "Crystal.finiteDiag_range",
+      "Crystal.dominant_inverse",
+      "Crystal.finite_inverse",
+      "Crystal.lin_summable"
+    ],
+    "file": "Results/Lemma_3_5_ComparisonAndLinearEstimates.lean"
+  },
+  {
+    "label": "lem:perron",
+    "number": "3.6",
+    "title": "Greatest subsolution",
+    "statement_sha256": "da5e97a9e4a48083ff515f126fd9cea087874c389fdec31d179d5b3ab2117024",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.greatest_subsolution",
+      "Crystal.Continuum.greatest_subsolution"
+    ],
+    "file": "Results/Lemma_3_6_GreatestSubsolution.lean"
+  },
+  {
+    "label": "lem:strict-tail",
+    "number": "3.7",
+    "title": "Bounds for uniformly strict subsolutions",
+    "statement_sha256": "08a9af27ebed9f94328faf2793fae1453108e34896061dc88e9f26317d3b5b4b",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.strict_bounds",
+      "Crystal.strict_sup",
+      "Crystal.margin_below_one",
+      "Crystal.strict_tail"
+    ],
+    "file": "Results/Lemma_3_7_BoundsForUniformlyStrictSubsolutions.lean"
+  },
+  {
+    "label": "lem:margin",
+    "number": "3.8",
+    "title": "Exclusion of uniformly strict subsolutions",
+    "statement_sha256": "e84001dc82c0cbea1258bc37c54057920bb2add5d7c7ddc3cb4b2781e9590a9c",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.no_margin_near",
+      "Crystal.Front.no_margin",
+      "Crystal.Front.no_subsolution"
+    ],
+    "file": "Results/Lemma_3_8_ExclusionOfUniformlyStrictSubsolutions.lean"
+  },
+  {
+    "label": "lem:finiteorder",
+    "number": "3.9",
+    "title": "Order from a finite interval",
+    "statement_sha256": "b0f570f9e625258c8b7550ab1d9603ddae9c73e517fcab298bd114260ef21b32",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.order_from_finite",
+      "Crystal.kernel_comparison",
+      "Crystal.chord_lin"
+    ],
+    "file": "Results/Lemma_3_9_OrderFromAFiniteInterval.lean"
+  },
+  {
+    "label": "lem:nearby",
+    "number": "3.10",
+    "title": "Nearby solutions and their order",
+    "statement_sha256": "d5630008732060259119786b244a33a6a5dbeae7fa83ae1ac1ac7e4a70005681",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.nearby_order",
+      "Crystal.Front.nearby",
+      "Crystal.monotone_of_secant",
+      "Crystal.order_from_finite",
+      "Crystal.Front.tail_chord"
+    ],
+    "file": "Results/Lemma_3_10_NearbySolutionsAndTheirOrder.lean"
+  },
+  {
+    "label": "lem:selection",
+    "number": "3.11",
+    "title": "A common subsequence",
+    "statement_sha256": "2c37951d48eb322c964f62ea084a3afa8c1d9eb10b0c05e7977627d2fad8d014",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.common_subsequence"
+    ],
+    "file": "Results/Lemma_3_11_ACommonSubsequence.lean"
+  },
+  {
+    "label": "prop:family",
+    "number": "4.1",
+    "title": "The modified equation",
+    "statement_sha256": "17c643fb04d1fc25d162d256c7f4427f5a25353192d984cb75d4d786fc8eeaf3",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.common_radii",
+      "Crystal.inverse_balls",
+      "Crystal.Front.inverse_preserves_sums",
+      "Crystal.Front.phase_real",
+      "Crystal.Front.complex_kernel",
+      "Crystal.local_chart",
+      "Crystal.phase_exists",
+      "Crystal.Front.phase",
+      "Crystal.Front.phase_tangent",
+      "Crystal.Phase.linear_identity",
+      "Crystal.Front.complex_tangent",
+      "Crystal.Front.complex_inverse",
+      "Crystal.Front.corrector"
+    ],
+    "file": "Results/Proposition_4_1_TheModifiedEquation.lean"
+  },
+  {
+    "label": "prop:defect",
+    "number": "4.2",
+    "title": "Reduction to a scalar equation",
+    "statement_sha256": "d7337b1e37fde15cbbd77c7fee477ce831f96afafddfafd8501f90ed5ea4612f",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.common_radii",
+      "Crystal.Phase.local_identities",
+      "Crystal.scalar_reduction",
+      "Crystal.Phase.defect_eq",
+      "Crystal.Phase.defect_reg",
+      "Crystal.Phase.flat"
+    ],
+    "file": "Results/Proposition_4_2_ReductionToAScalarEquation.lean"
+  },
+  {
+    "label": "prop:sign",
+    "number": "4.3",
+    "title": "Sign of the defect",
+    "statement_sha256": "aad2a3a577bf5146d43d532ff5856e6800d1fc143897f397c58f83171f8a93a4",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.defect_strict"
+    ],
+    "file": "Results/Proposition_4_3_SignOfTheDefect.lean"
+  },
+  {
+    "label": "lem:continue",
+    "number": "4.4",
+    "title": "Continuation in the parameter",
+    "statement_sha256": "801d7b7497d8f2c0a5e7a93da4641e451ada0828124109793dbfdc87c17058e4",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.continuation_interval",
+      "Crystal.continue_parameter",
+      "Crystal.Front.nearby"
+    ],
+    "file": "Results/Lemma_4_4_ContinuationInTheParameter.lean"
+  },
+  {
+    "label": "lem:kernel",
+    "number": "4.5",
+    "title": "Nontrivial kernel",
+    "statement_sha256": "b718c55c084ce2276a230801f64a83123ad4a23e740ac08b1f88d99c01f82bad",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.edge_kernel"
+    ],
+    "file": "Results/Lemma_4_5_NontrivialKernel.lean"
+  },
+  {
+    "label": "lem:range",
+    "number": "4.6",
+    "title": "Nonnegative elements in the range",
+    "statement_sha256": "a64a6a394c7b8f372d7da9ca125236d24eb719a7adc916848e19f92fec28bd72",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.image_zero",
+      "Crystal.spread_image",
+      "Crystal.Front.no_strict"
+    ],
+    "file": "Results/Lemma_4_6_NonnegativeElementsInTheRange.lean"
+  },
+  {
+    "label": "lem:simple",
+    "number": "4.7",
+    "title": "Positivity and simplicity",
+    "statement_sha256": "8e2faa3ed9ae308fb98b04f83b536c0cde71300d0f22f19fef619f0dc4caa8c7",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.positive_kernel",
+      "Crystal.Front.simple_kernel",
+      "Crystal.Front.phase_tangent",
+      "Crystal.Front.corrector"
+    ],
+    "file": "Results/Lemma_4_7_PositivityAndSimplicity.lean"
+  },
+  {
+    "label": "lem:modified",
+    "number": "4.8",
+    "title": "Invertibility after modification at one site",
+    "statement_sha256": "715b2b16c560318b30387b7a7fb8927c6d8fdb84877cb872078c4fb64e195fd5",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.gauge_inverse",
+      "Crystal.Front.complex_inverse"
+    ],
+    "file": "Results/Lemma_4_8_InvertibilityAfterModificationAtOneSite.lean"
+  },
+  {
+    "label": "lem:nonpos",
+    "number": "4.9",
+    "title": "Nonpositivity of the defect",
+    "statement_sha256": "b0abff8dc8c7f699c302d077c7c6fb7d6d0f9be117c3b46387c06857e8cf217d",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.defect_nonpos"
+    ],
+    "file": "Results/Lemma_4_9_NonpositivityOfTheDefect.lean"
+  },
+  {
+    "label": "lem:negativezero",
+    "number": "4.10",
+    "title": "Order at negative parameters",
+    "statement_sha256": "1289fa94df6cb605a6f438cbab05e2d753d0241e2796d8a005d5a21d70cf3ea3",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.negative_zero"
+    ],
+    "file": "Results/Lemma_4_10_OrderAtNegativeParameters.lean"
+  },
+  {
+    "label": "prop:maximum",
+    "number": "5.2",
+    "title": "Maximum principle",
+    "statement_sha256": "a29e5b23bf90683d3b705f4ce5732bd9e413e10d4927c5b5ac565845066efe7d",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.maximum_principle",
+      "Crystal.maximum_on_kernel",
+      "Crystal.disk_mem"
+    ],
+    "file": "Results/Proposition_5_2_MaximumPrinciple.lean"
+  },
+  {
+    "label": "prop:interior",
+    "number": "5.3",
+    "title": "Finite control and an interior disk",
+    "statement_sha256": "f3ffa0a81ace7ceebeb8186fa2bbef17878ede636f77525d8186b2e96ef0a7c5",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Control.finite_control",
+      "Crystal.Control.splitting",
+      "Crystal.stationary_chart",
+      "Crystal.Control.separates",
+      "Crystal.Control.box_compact",
+      "Crystal.Control.compare",
+      "Crystal.price_strip",
+      "Crystal.score_deriv",
+      "Crystal.increase",
+      "Crystal.score_reg",
+      "Crystal.Control.no_score",
+      "Crystal.Control.interior_disk",
+      "Crystal.Control.no_disk"
+    ],
+    "file": "Results/Proposition_5_3_FiniteControlAndAnInteriorDisk.lean"
+  },
+  {
+    "label": "lem:produce",
+    "number": "5.5",
+    "title": "Producing a peak",
+    "statement_sha256": "0129a13b19b837e26631fb2d2c041fa355ddd4849329ac4aa0f22955a1e27527",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.produce_peak",
+      "Crystal.tilt_max",
+      "Crystal.peak_of_linear"
+    ],
+    "file": "Results/Lemma_5_5_ProducingAPeak.lean"
+  },
+  {
+    "label": "lem:relocate",
+    "number": "5.6",
+    "title": "Moving a peak",
+    "statement_sha256": "3454eb8f43c93440a349bf7dd7540d4a0b67a5b8c8732144a4f7d116a223a1a8",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Peak.relocate"
+    ],
+    "file": "Results/Lemma_5_6_MovingAPeak.lean"
+  },
+  {
+    "label": "lem:finite",
+    "number": "5.7",
+    "title": "Recovery from finitely many parameters",
+    "statement_sha256": "0e0e88748da33a6c58d4ecbb1dc1d5f83f885c4328d6c0faf547f4205659e1eb",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.finite_chart"
+    ],
+    "file": "Results/Lemma_5_7_RecoveryFromFinitelyManyParameters.lean"
+  },
+  {
+    "label": "lem:constraints",
+    "number": "5.8",
+    "title": "Absence of holomorphic constraints",
+    "statement_sha256": "f5a54bed06258b596cde1fcb9e2ed8b40eae605874066a423c54ce73965fb722",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.constraint_zero",
+      "Crystal.ChartAt.stable",
+      "Crystal.line_flat",
+      "Crystal.vector_constraint",
+      "Crystal.ChartAt.reduce"
+    ],
+    "file": "Results/Lemma_5_8_AbsenceOfHolomorphicConstraints.lean"
+  },
+  {
+    "label": "lem:recovery",
+    "number": "5.9",
+    "title": "Recovery on an open neighbourhood",
+    "statement_sha256": "56686f5045f784ddf1123cfc4c05ed8193655e72ab5fd7cc43a2b2e21652e30b",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.ChartAt.recovery"
+    ],
+    "file": "Results/Lemma_5_9_RecoveryOnAnOpenNeighbourhood.lean"
+  },
+  {
+    "label": "lem:peak",
+    "number": "5.10",
+    "title": "Exclusion of interior peak points",
+    "statement_sha256": "e4551b3ba75471056332b56d8c5f950c9466561492e54ace46296b74265013cd",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.no_local_peak",
+      "Crystal.ChartAt.no_peak"
+    ],
+    "file": "Results/Lemma_5_10_ExclusionOfInteriorPeakPoints.lean"
+  },
+  {
+    "label": "lem:uniform",
+    "number": "5.11",
+    "title": "Uniform bound",
+    "statement_sha256": "6dd8d81e257f4a24b0df413e097a53918e3e60d14531285df10b1dcb9ca1864d",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Zeros.bound"
+    ],
+    "file": "Results/Lemma_5_11_UniformBound.lean"
+  },
+  {
+    "label": "lem:box",
+    "number": "5.12",
+    "title": "Contraction on the tails",
+    "statement_sha256": "819808120b51d8f8676a5a7c7699d5603c61f3f99b9cd6cd6147b19ae8163617",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Control.contraction"
+    ],
+    "file": "Results/Lemma_5_12_ContractionOnTheTails.lean"
+  },
+  {
+    "label": "lem:tail-sign",
+    "number": "5.13",
+    "title": "Sign of the imaginary part",
+    "statement_sha256": "fa1cb24cff2e33269d6494a5701c32c47babf4b3d22ddfa436f1365b64186a67",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Control.sign"
+    ],
+    "file": "Results/Lemma_5_13_SignOfTheImaginaryPart.lean"
+  },
+  {
+    "label": "lem:inside",
+    "number": "5.14",
+    "title": "Interior points",
+    "statement_sha256": "8960e58c575726609629713850f0023602c23f43ef00fe55aa64099fea58b523",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Control.score_pos",
+      "Crystal.Control.interior",
+      "Crystal.Control.inside",
+      "Crystal.Zeros.positive"
+    ],
+    "file": "Results/Lemma_5_14_InteriorPoints.lean"
+  },
+  {
+    "label": "lem:simultaneous",
+    "number": "6.1",
+    "title": "Simultaneous limits",
+    "statement_sha256": "98c421e790ead97be023c1475a2d569d32391d8a34d81b3a2d1ff606ea7aec36",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Tilt.first",
+      "Crystal.layers_of_tilts",
+      "Crystal.rowShift_eq",
+      "Crystal.stationary_limit"
+    ],
+    "file": "Results/Lemma_6_1_SimultaneousLimits.lean"
+  },
+  {
+    "label": "lem:dichotomy",
+    "number": "6.2",
+    "title": "The limiting parameter and the two alternatives",
+    "statement_sha256": "4ba518896be272055b07ea985c90cb66de7b0d1e8b90d5d1bbe6e385b4ab248d",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Layer.alternatives",
+      "Crystal.layer_edge_bound"
+    ],
+    "file": "Results/Lemma_6_2_TheLimitingParameterAndTheTwoAlternatives.lean"
+  },
+  {
+    "label": "lem:variation",
+    "number": "6.3",
+    "title": "Persistence of transverse variation",
+    "statement_sha256": "91ec16285a9dece07254486ad964dad6586ed466ca810d304b381440421e11c0",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.persistent_variation",
+      "Crystal.no_cover",
+      "Crystal.uniform_of_pointwise"
+    ],
+    "file": "Results/Lemma_6_3_PersistenceOfTransverseVariation.lean"
+  },
+  {
+    "label": "prop:slide",
+    "number": "7.1",
+    "title": "Sliding",
+    "statement_sha256": "6eef48c5ba4f17b37defbd8d9e8404afb386cc846b0c3c4cbdc3f35eccb7054b",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Transition.slide_curve",
+      "Crystal.Transition.sliding",
+      "Crystal.slide_family",
+      "Crystal.slide_all"
+    ],
+    "file": "Results/Proposition_7_1_Sliding.lean"
+  },
+  {
+    "label": "prop:build",
+    "number": "7.2",
+    "title": "Construction near a single discrete profile",
+    "statement_sha256": "f35ddb542bf5861ec8a13dc1d155f9afbeb33150abcd9289ab6e64191db02299",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.supersolution",
+      "Crystal.Front.construct",
+      "Crystal.Phase.barrier",
+      "Crystal.Phase.family_uniform"
+    ],
+    "file": "Results/Proposition_7_2_ConstructionNearASingleDiscreteProfile.lean"
+  },
+  {
+    "label": "lem:tailorder",
+    "number": "7.3",
+    "title": "Comparison on the tails",
+    "statement_sha256": "60d81b475e4e0f512d9efa34f1209ca6bdbbb84b45a87cf093928628305f9a91",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.compare_core",
+      "Crystal.cubic_left",
+      "Crystal.cubic_right"
+    ],
+    "file": "Results/Lemma_7_3_ComparisonOnTheTails.lean"
+  },
+  {
+    "label": "lem:slide-nonempty",
+    "number": "7.4",
+    "title": "Nonemptiness of $\\mathcal T$",
+    "statement_sha256": "743b12748f424c96b0ff543e252df509147e5d484dd742f2cbde15fbebb21472",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Transition.sliding",
+      "Crystal.slide_start"
+    ],
+    "file": "Results/Lemma_7_4_NonemptinessOfTheSlideSet.lean"
+  },
+  {
+    "label": "lem:ordergap",
+    "number": "7.5",
+    "title": "Uniform separation",
+    "statement_sha256": "a9277f8a2bb8c7d1d7874d9c594ba2df5ed7ca636100c6bd0b32cb37c88bc0b3",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.order_gap",
+      "Crystal.cubic_lower"
+    ],
+    "file": "Results/Lemma_7_5_UniformSeparation.lean"
+  },
+  {
+    "label": "lem:slide-open",
+    "number": "7.6",
+    "title": "Openness of $\\mathcal T$",
+    "statement_sha256": "0d845862ba2c2aa1e5f5c5c5671f97fc327a248be254225c56f80fffa1d3de02",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.slide_open"
+    ],
+    "file": "Results/Lemma_7_6_OpennessOfTheSlideSet.lean"
+  },
+  {
+    "label": "lem:fit",
+    "number": "7.7",
+    "title": "Persistence of the order",
+    "statement_sha256": "f2e83c35a3c60b6e76ba20610c39ea4c0cd7cb2ad47cc9405f2d88bf96ac28d0",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.persistence",
+      "Crystal.Front.fit",
+      "Crystal.Phase.barrier"
+    ],
+    "file": "Results/Lemma_7_7_PersistenceOfTheOrder.lean"
+  },
+  {
+    "label": "lem:expansion",
+    "number": "7.8",
+    "title": "Coefficients of the residual",
+    "statement_sha256": "275278dc2b92d16a980a52a5b4fadb32441c19a17ff71b3b929f9291029c6da2",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.uniform_expansion",
+      "Crystal.bent_jet",
+      "Crystal.bent_eq",
+      "Crystal.row_jet",
+      "Crystal.eq_jet",
+      "Crystal.curvature_estimate"
+    ],
+    "file": "Results/Lemma_7_8_CoefficientsOfTheResidual.lean"
+  },
+  {
+    "label": "lem:residual",
+    "number": "7.9",
+    "title": "Reduction to the phase crossing",
+    "statement_sha256": "14dd7d365f8bbf4ef1b17b5301749df27bb010c6ed07e228654eea7ed9537ede",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Phase.R_values",
+      "Crystal.Phase.R_strict",
+      "Crystal.strict_uniform"
+    ],
+    "file": "Results/Lemma_7_9_ReductionToThePhaseCrossing.lean"
+  },
+  {
+    "label": "lem:drift",
+    "number": "7.10",
+    "title": "Cancellation of the drift",
+    "statement_sha256": "e34e6ca0bee770df02938825f08f91ec4311968e82e340d86fed35d7e5d86cf3",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.drift_zero",
+      "Crystal.drift_corrector",
+      "Crystal.symmetric_zero",
+      "Crystal.Phase.W_reg",
+      "Crystal.Front.corrector"
+    ],
+    "file": "Results/Lemma_7_10_CancellationOfTheDrift.lean"
+  },
+  {
+    "label": "lem:corrections",
+    "number": "7.11",
+    "title": "Construction and bounds for the corrections",
+    "statement_sha256": "c753747e6562a9a7afd93056a786e7305efcf6576ec03538f3c0e3f1ee94fb7e",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.phase_derivatives_bounded",
+      "Crystal.Phase.Z_reg",
+      "Crystal.along_weighted",
+      "Crystal.along_twice",
+      "Crystal.Phase.solve_eq",
+      "Crystal.Phase.solve_reg",
+      "Crystal.Front.good",
+      "Crystal.Phase.R_reg"
+    ],
+    "file": "Results/Lemma_7_11_ConstructionAndBoundsForTheCorrections.lean"
+  },
+  {
+    "label": "lem:bend",
+    "number": "7.12",
+    "title": "Expansion at the phase crossing",
+    "statement_sha256": "8ed0427d47c9330b97ec9850324e5be163bbc4a06f5afe4d1ebbd772058dbd41",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Front.crossing_expansion",
+      "Crystal.quadratic_zero",
+      "Crystal.Front.melnikov_pairing"
+    ],
+    "file": "Results/Lemma_7_12_ExpansionAtThePhaseCrossing.lean"
+  },
+  {
+    "label": "lem:weighted",
+    "number": "7.13",
+    "title": "Weighted sum of squares",
+    "statement_sha256": "5f73229c14b250919d00d5008782662ab18162294733e4987546e6045affa127",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.weighted_identity",
+      "Crystal.four_squares_sum",
+      "Crystal.weighted_squares",
+      "Crystal.neighbour_bounds"
+    ],
+    "file": "Results/Lemma_7_13_WeightedSumOfSquares.lean"
+  },
+  {
+    "label": "lem:diff",
+    "number": "7.14",
+    "title": "Positivity of the Melnikov constant",
+    "statement_sha256": "8c41400818614cf9415dca09b2a64abf738df34cf46ebef17b3cce10eb728fec",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.melnikov_identity",
+      "Crystal.melnikov_squares",
+      "Crystal.energy_local",
+      "Crystal.energy_pos",
+      "Crystal.transverse_obstruction",
+      "Crystal.Front.bend_sign"
+    ],
+    "file": "Results/Lemma_7_14_PositivityOfTheMelnikovConstant.lean"
+  },
+  {
+    "label": "prop:balance",
+    "number": "A.1",
+    "title": "Balance and symmetry",
+    "statement_sha256": "83ad36fd9990c40d0ed544b036554412c36173cc5395dd162cf38660b6481075",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.balance_symmetry",
+      "Crystal.balanced_wave",
+      "Crystal.Wave.reflect",
+      "Crystal.lower_eq"
+    ],
+    "file": "Results/Proposition_A_1_BalanceAndSymmetry.lean"
+  },
+  {
+    "label": "prop:closed",
+    "number": "A.2",
+    "title": "The closed interval",
+    "statement_sha256": "20c72bbd4f53d736692c8e986f828fe5e86f444365e3a6ef25e7bc15d69baa14",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.closed_interval",
+      "Crystal.pinSet_interval",
+      "Crystal.Continuum.between"
+    ],
+    "file": "Results/Proposition_A_2_TheClosedInterval.lean"
+  },
+  {
+    "label": "lem:min",
+    "number": "A.3",
+    "title": "Energy minimization",
+    "statement_sha256": "91e17ddb01b3baca6ec6b1f87c848bba54e2ff06a85f29581854ae080984d449",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.normalized_minimum",
+      "Crystal.exists_minimum",
+      "Crystal.Minimum.total",
+      "Crystal.Minimum.central"
+    ],
+    "file": "Results/Lemma_A_3_EnergyMinimization.lean"
+  },
+  {
+    "label": "lem:stationary",
+    "number": "A.4",
+    "title": "Stationarity at balance",
+    "statement_sha256": "5a859f0b95f663e7bb9a827b25558d8c2e62682e5c052370db3cecb71bea66c9",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Minimum.stationary"
+    ],
+    "file": "Results/Lemma_A_4_StationarityAtBalance.lean"
+  },
+  {
+    "label": "lem:varying-shifts",
+    "number": "A.5",
+    "title": "Limits under varying shifts",
+    "statement_sha256": "9c04ab68d779b0f17d2fb709eb7cdd253be8ae5db39ac31e8f0c8837461c3cf4",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.varying_shifts",
+      "Crystal.waves_of_crossing",
+      "Crystal.approximants"
+    ],
+    "file": "Results/Lemma_A_5_LimitsUnderVaryingShifts.lean"
+  },
+  {
+    "label": "lem:subharmonic",
+    "number": "A.6",
+    "title": "Exclusion of subharmonic profiles",
+    "statement_sha256": "aaeb04aedc2247fc1bd170bc1c09efa04f26030bb9b3b9b957a0dd55e33a3d3b",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.no_subharmonic_wave"
+    ],
+    "file": "Results/Lemma_A_6_ExclusionOfSubharmonicProfiles.lean"
+  },
+  {
+    "label": "lem:attain",
+    "number": "A.7",
+    "title": "Attainment",
+    "statement_sha256": "2058356b09aea0b27533f4b9e761249483dd63e74b0e0d6c18c24701711c877d",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.upper_mem",
+      "Crystal.Wave.quarter",
+      "Crystal.wave_of_quarter",
+      "Crystal.pinSet_open_range"
+    ],
+    "file": "Results/Lemma_A_7_Attainment.lean"
+  },
+  {
+    "label": "lem:orderprofiles",
+    "number": "A.8",
+    "title": "Ordering two profiles",
+    "statement_sha256": "cd6b3aa08c5a915f2d0996b3464fabf0c34455e68cdeb2283ae0531c5f7a7038",
+    "status": "checked declarations",
+    "declarations": [
+      "Crystal.Continuum.compare",
+      "Crystal.Wave.translated"
+    ],
+    "file": "Results/Lemma_A_8_OrderingTwoProfiles.lean"
+  }
+]
